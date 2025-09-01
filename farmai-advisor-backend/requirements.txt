@@ -1,0 +1,66 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# Async & HTTP
+aiohttp==3.9.1
+asyncio-mqtt==0.13.0
+httpx==0.25.2
+
+# Database
+motor==3.3.2
+pymongo==4.6.0
+redis==5.0.1
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+asyncpg==0.29.0
+
+# AI & ML
+openai==1.3.7
+anthropic==0.7.7
+sentence-transformers==2.2.2
+transformers==4.36.2
+torch==2.1.1
+torchvision==0.16.1
+
+# External APIs & Services
+python-dotenv==1.0.0
+requests==2.31.0
+twilio==8.10.0
+pyowm==3.5.0  # Updated from 3.3.0
+nasapy>=0.2.0  # Updated from non-existent 0.0.6
+google-cloud-storage==2.13.0
+boto3==1.34.0
+beautifulsoup4==4.12.2
+
+# Utilities
+python-dateutil==2.8.2
+pillow==10.1.0
+pandas==2.1.4
+numpy==1.25.2
+pytz==2023.3.post1
+tzdata==2023.4
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+httpx==0.25.2
+
+# Other
+Jinja2==3.1.2
+MarkupSafe==2.1.3
+click==8.1.7
+anyio==3.7.1
+sniffio==1.3.0
+h11==0.14.0
+python-jose==3.3.0
+passlib==1.7.4
+bcrypt==4.0.1
+cryptography==41.0.7
+
+asyncpg==0.29.0
+
+python-jose==3.3.0
